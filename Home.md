@@ -21,6 +21,6 @@ Acceso inmediato + descargas
 
 No olvides colocar tu email para enviar el libro en formato digital.
 
-[Comprar ahora](https://buy.stripe.com/14k9C635z45r10c8wx
-)
-¿Dudas? Escríbeme por WhatsApp: +1 (407) 844-7019
+[Comprar ahora](https://buy.stripe.com/14k9C635z45r10c8wx)
+
+¿Dudas? Escríbeme al DM @tucocinalegal
