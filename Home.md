@@ -1,4 +1,5 @@
-**¿Sueñas con vender tus tequeños o pastelitos, pero no sabes por dónde empezar?**
+``**¿Sueñas con vender tus tequeños o pastelitos, pero no sabes por dónde empezar?**``
+
 Con esta guía práctica y en español, aprenderás paso a paso cómo registrar tu negocio, obtener todos tus permisos y licencias, y preparar tu marca para supermercados o ferias.
 
 ✅ ¿Qué incluye?
